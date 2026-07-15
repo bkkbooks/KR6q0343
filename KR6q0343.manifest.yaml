@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0343/v1
 canonical_location: https://kanripo.org/bkk/KR6q0343/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 曇芳守忠禪師語錄
   identifiers:
@@ -21,13 +21,13 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0343_000.yaml, hash: 'sha256:12720c15c8fb80d4ec72c6edf48f8f3d34d84bb90ed9cf8db93047fcaed10a96'}
-  - {seq: 1, filename: KR6q0343_001.yaml, hash: 'sha256:162d150d5122aa810225ed30edefa8495e14911df6ac9f6e1ab103acccd54830'}
-  - {seq: 2, filename: KR6q0343_002.yaml, hash: 'sha256:ea27c35b8c0357d93f889f03383f086c3a9144aa26dae644c09ade8f3090324e'}
+  - {seq: 0, filename: KR6q0343_000.yaml, hash: 'sha256:0bd60b6b10d77df4c92e5e406a216f1f1fdcb0c6b02ebbdc7238dab7a8178b38'}
+  - {seq: 1, filename: KR6q0343_001.yaml, hash: 'sha256:58e7063dba7296a3f72e95086eb5c02bd7b6358b90330a97d1557a87805c28e4'}
+  - {seq: 2, filename: KR6q0343_002.yaml, hash: 'sha256:0d6c4b6ed6a3e08571a4bdf2e69e88ed3d000d431b47487a5aec1af1a2df9cd8'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0343_000.markers.yaml, hash: 'sha256:854083c62807148f8dde25b0444d32ff93ad10166e11ea71d31e878b103abdc0'}
-  - {seq: 1, role: markers, filename: assets/KR6q0343_001.markers.yaml, hash: 'sha256:5665740d09ea8b53e15847a8b678d49eb851680cd12f18d1ae8c3b40222bc346'}
-  - {seq: 2, role: markers, filename: assets/KR6q0343_002.markers.yaml, hash: 'sha256:64dda75a1ebcc990e04b16260ffadc5f4165d1393f1b00ba63753ee5105c19cf'}
+  - {seq: 0, role: markers, filename: assets/KR6q0343_000.markers.yaml, hash: 'sha256:3532718f16786f7b68bc66f024b51b28d7b59b137b20c085d635f41068d917d2'}
+  - {seq: 1, role: markers, filename: assets/KR6q0343_001.markers.yaml, hash: 'sha256:f8b93a10687b220ce5e97dbae78b3919652d8bac94f2d428ed12a467c90b0e90'}
+  - {seq: 2, role: markers, filename: assets/KR6q0343_002.markers.yaml, hash: 'sha256:137022a9c06246476143675c8a39acac5ca4419d4d8a25e34e1fd55950bd1d8c'}
 table_of_contents:
 - ref:
     seq: 0
@@ -999,4 +999,7 @@ table_of_contents:
   label: No. 1410-F 元故大中大夫佛海普印廣慈圓悟大禪師大龍翔集慶寺長老忠公塔銘
   type: mulu
   level: 1
-hash: sha256:b876ac4b7032d625032d8ad8890c8183f63efbbde1848239858e5dbb1867e2da
+hash: sha256:57a2be8449a79c85c7e09fd541a2ea016348286aed86e2c26e2e6d1848df9196
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
