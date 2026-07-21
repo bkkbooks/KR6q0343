@@ -19,11 +19,11 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0343_000-X.yaml, hash: 'sha256:12720c15c8fb80d4ec72c6edf48f8f3d34d84bb90ed9cf8db93047fcaed10a96'}
+  - {seq: 0, filename: KR6q0343_000-X.yaml, hash: 'sha256:88b4174e3cab747ad87b639d1b44e45a6bba490bc94b51f8f2638101950fb3c1'}
   - {seq: 1, filename: KR6q0343_001-X.yaml, hash: 'sha256:162d150d5122aa810225ed30edefa8495e14911df6ac9f6e1ab103acccd54830'}
   - {seq: 2, filename: KR6q0343_002-X.yaml, hash: 'sha256:ea27c35b8c0357d93f889f03383f086c3a9144aa26dae644c09ade8f3090324e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0343_000-X.markers.yaml, hash: 'sha256:84969a67ebd9c5129b6f66aa9bf9f138e499f016ff294de94b7ddf26253efc6d'}
+  - {seq: 0, role: markers, filename: assets/KR6q0343_000-X.markers.yaml, hash: 'sha256:2e0a57c90f383c1de748696a8de1884a7da76e9c35dbc44ed919e7c82331ceda'}
   - {seq: 1, role: markers, filename: assets/KR6q0343_001-X.markers.yaml, hash: 'sha256:b59e0c5ff9fefba1e2685099861b473b58764d0876d0bf069b20ee513fdb4929'}
   - {seq: 2, role: markers, filename: assets/KR6q0343_002-X.markers.yaml, hash: 'sha256:30200c4fea4b0be2a3f79e74291c36444d424deff63b7882a02518582c178bc0'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0343_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1410-A 曇芳和尚語錄敘
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0343_X_000-mulu-2
     span:
-    - front
+    - body
     - 551
     - 551
   label: 曇芳和尚語錄目次
@@ -997,4 +997,4 @@ table_of_contents:
   label: No. 1410-F 元故大中大夫佛海普印廣慈圓悟大禪師大龍翔集慶寺長老忠公塔銘
   type: mulu
   level: 1
-hash: sha256:32f611fbd3520aeb0264b08c2b5b1ddff0c0be6142499c0f2c4a870213cf4bec
+hash: sha256:1c2621b7cf3fd2fa0061fcc37f48535af578e0f4521ce08d2af530a5bcef1502
